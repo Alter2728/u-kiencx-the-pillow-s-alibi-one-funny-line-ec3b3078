@@ -1,15 +1,16 @@
 """Write the entry text: one funny line, the pillow's alibi for lateness.
 
-The pillow pleads not guilty by reframing the oversleep as a protest:
-it staged a sit-in against the alarm clock, the real bully. Distinct
-pillow voice, an unexpected twist, and clear in a single reading.
+The pillow pleads not guilty by reframing the oversleep as a hostage
+negotiation it won: it held the owner's head in its feathers, and the
+alarm's only ransom offer was another snooze. Distinct pillow voice,
+an unexpected twist, and clear in a single reading.
 """
 
 import os
 
 LINE = (
-    "I didn't make you late; I staged a sit-in until you admitted "
-    "the alarm clock has been bullying us both for years."
+    "I didn't make you late\u2014I held your head hostage in my feathers, "
+    "and your alarm's only ransom was another snooze."
 )
 
 

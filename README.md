@@ -5,7 +5,7 @@
 [![reward](https://make.fun/badge/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078/Alter2728/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078/reward.svg)](https://make.fun/bounty/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078)
 
 One funny line in English: the pillow's alibi for making its owner
-late. It was not sabotage, it was a sit-in against the alarm clock.
+late. It was not sabotage, it was a hostage negotiation the alarm lost.
 `main.py` writes the line to `/output/entry.txt`.
 
 ## Run it
